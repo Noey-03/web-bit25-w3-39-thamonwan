@@ -1,0 +1,120 @@
+/* ==========================================
+   Cute & Pastel Style Theme (ลบเหลี่ยม 100%)
+   ========================================== */
+
+body {
+    background-color: #fcf6f5;
+    color: #5d576b;
+    font-family: 'Mali', cursive, sans-serif;
+    padding: 40px;
+    margin: 0;
+}
+
+/* กล่องครอบตารางให้ดูนุ่มนิ่ม */
+.game-table-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 24px;
+    box-shadow: 0 10px 25px rgba(255, 154, 158, 0.15);
+    border: 3px solid #ffe3e3;
+}
+
+/* สไตล์ตาราง (ล้างความเหลี่ยมทิ้งทั้งหมด) */
+.game-table {
+    width: 100%;
+    border-collapse: separate !important; /* บังคับให้ขอบแยกจากกันเพื่อทำมุมมน */
+    border-spacing: 0 !important; /* ลบเส้นซ้อนกันระหว่างช่อง */
+    margin-bottom: 25px;
+    border-radius: 20px; /* ความมนของตาราง */
+    overflow: hidden; /* ตัดขอบเนื้อหาข้างในให้มนตามตาราง */
+    border: 2px solid #ffe3e3; /* เส้นขอบด้านนอกสุด */
+}
+
+/* หัวตาราง */
+.game-table th {
+    background-color: #fff0f0;
+    color: #ff758c;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 18px;
+    text-align: left;
+    border-bottom: 2px solid #ffe3e3;
+    border-top: none;
+}
+
+/* ช่องข้อมูลในตาราง */
+.game-table td {
+    padding: 18px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #fff0f0; /* เส้นคั่นแถวบางๆ สีชมพู */
+    border-left: none; /* ลบเส้นคั่นแนวตั้งออกเพื่อความมินิมอล */
+    border-right: none;
+    vertical-align: middle;
+    font-size: 15px;
+    transition: background-color 0.2s ease;
+}
+
+/* ลบเส้นแถวสุดท้ายเพื่อให้มุมด้านล่างโค้งมนสวยพอดี */
+.game-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* ชี้แถวแล้วเปลี่ยนสีชมพูเรื่อๆ */
+.game-table tr:hover td {
+    background-color: #fff9f9;
+}
+
+/* ส่วนของเล่นเสริมความน่ารัก */
+.game-id { color: #a1c4fd; font-weight: 700; }
+.game-name { font-weight: 700; color: #5d576b; }
+.price-tag { color: #ff758c; font-weight: 700; }
+
+/* รูปปกเกมเด้งดึ๋ง */
+.game-cover {
+    width: 120px;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    display: inline-block; 
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease;
+}
+.game-cover:hover {
+    transform: scale(1.08) rotate(2deg);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ป้ายประเภทเกม */
+.type-badge {
+    background-color: #f1f0ff;
+    color: #7f78d2;
+    padding: 6px 16px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+/* ปุ่มลิงก์ก้อนเมฆน่ารัก */
+.footer-actions { text-align: center; margin-top: 25px; }
+.btn-room {
+    display: inline-block;
+    background: linear-gradient(120deg, #ff9a9e 0%, #fecfef 100%);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 40px;
+    font-weight: 700;
+    font-size: 18px;
+    border-radius: 50px;
+    box-shadow: 0 6px 15px rgba(255, 154, 158, 0.4);
+    transition: all 0.3s ease;
+}
+.btn-room:hover {
+    transform: translateY(-4px) scale(1.04); 
+    box-shadow: 0 8px 20px rgba(255, 154, 158, 0.6);
+}
+.btn-room:active {
+    transform: translateY(-1px) scale(0.98); 
+    box-shadow: 0 3px 8px rgba(255, 154, 158, 0.4); 
+}
