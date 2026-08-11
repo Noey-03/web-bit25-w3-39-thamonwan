@@ -1,7 +1,0 @@
-$a = ["ant", "bbird", "cat"]
-
-$b = [
-    "name" => "kk",
-    "age" => "23",
-    "phon" => ""
-]

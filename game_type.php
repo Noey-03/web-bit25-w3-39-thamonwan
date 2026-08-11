@@ -13,7 +13,21 @@
 </head>
 <body>
 
+    <div class="header">
+        <div class="header-inner">
+            <h2>Game shop</h2>
+        </div>
+        <div class="top-menu">
+                <a href="index.php">Home</a>
+                <a href="add_game.php">Add</a>
+                <a href="game_type.php">type</a>
+                <a href="manage_game.php">manage</a>
+            </div>
+    </div>
+
+    
     <?php
+        //แสดง error
         error_reporting(E_ALL);
         ini_set('display_errors', 1);
         ini_set('display_startup_errors', 1);
@@ -53,5 +67,13 @@
         </div>
     </div>
 
+    <footer class="footer">
+        <p>© 2026 Game Shop ✨ | จัดทำโดย นักศึกษาวิทยาลัยอาชีวศึกษา</p>
+
+        <div class="footer-links">
+            
+            <a href="#">ติดต่อ</a>
+        </div>
+    </footer>
 </body>
 </html>

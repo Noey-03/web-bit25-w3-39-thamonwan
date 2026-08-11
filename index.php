@@ -12,6 +12,17 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="header">
+        <div class="header-inner">
+            <h2>Game shop</h2>
+        </div>
+        <div class="top-menu">
+                <a href="index.php">Home</a>
+                <a href="add_game.php">Add</a>
+                <a href="game_type.php">Type</a>
+                <a href="manage_game.php">manage</a>
+        </div>
+    </div>
     
     <?php
     //แสดง error
@@ -61,9 +72,12 @@
     </table>
 
     <div class="footer-actions">
-        <a href="room.php" class="btn-room">💖 ประเภทเกม 💖</a>
+        <a href="game_type.php" class="btn-room">💖 ประเภทเกม 💖</a>
     </div>
 </div>
 
+    <footer class="footer">
+        <p>© 2026 Game Shop ✨ | จัดทำโดย นักศึกษาวิทยาลัยอาชีวศึกษา</p>
+    </footer>
 </body>
 </html>

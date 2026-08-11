@@ -118,3 +118,88 @@ body {
     transform: translateY(-1px) scale(0.98); 
     box-shadow: 0 3px 8px rgba(255, 154, 158, 0.4); 
 }
+
+/* Header */
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto 40px;
+    padding: 15px 25px;
+    background: #ffffff;
+    border: 3px solid #ffe3e3;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(255,154,158,0.15);
+}
+
+/* ชื่อเว็บ */
+.header-inner h2{
+    margin: 0;
+    font-size: 32px;
+    color: #5d576b;
+    font-weight: 700;
+}
+
+/* เมนูด้านขวา */
+.top-menu{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* ลิงก์เมนู */
+.top-menu a{
+    text-decoration: none;
+    color: #7f78d2;
+    background: #f8f3ff;
+    padding: 8px 16px;
+    font-size: 15px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: all .3s ease;
+}
+
+/* Hover */
+.top-menu a:hover{
+    background: linear-gradient(120deg, #ff9a9e, #fecfef);
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(255,154,158,.35);
+}
+
+/* กดปุ่ม */
+.top-menu a:active{
+    transform: scale(.97);
+}
+/* Footer */
+.footer{
+    max-width: 1200px;
+    margin: 50px auto 20px;
+    padding: 20px;
+    background: #ffffff;
+    border: 3px solid #ffe3e3;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(255,154,158,0.15);
+}
+
+.footer p{
+    margin: 0;
+    color: #5d576b;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.footer a{
+    color: #7f78d2;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 10px;
+    transition: .3s;
+}
+
+.footer a:hover{
+    color: #ff758c;
+}
+
