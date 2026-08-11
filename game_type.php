@@ -20,8 +20,8 @@
         <div class="top-menu">
                 <a href="index.php">Home</a>
                 <a href="add_game.php">Add</a>
-                <a href="game_type.php">type</a>
-                <a href="manage_game.php">manage</a>
+                <a href="game_type.php">Type</a>
+                <a href="manage_game.php">Manage</a>
             </div>
     </div>
 
